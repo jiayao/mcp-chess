@@ -1,4 +1,5 @@
 # MCP Chess Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/jiayao/mcp-chess)](https://archestra.ai/mcp-catalog/jiayao__mcp-chess)
 
 This MCP let's you play chess against any LLM.
 
