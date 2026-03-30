@@ -19,6 +19,10 @@ To use this chess server, add the following configuration to your MCP config:
 }
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/jiayao-mcp-chess).
+
 ## Usage
 
 Play a game:
